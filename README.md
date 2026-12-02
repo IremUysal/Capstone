@@ -215,7 +215,7 @@ See `docs/MODEL_BASELINE.md` for method, assumptions, Colab setup and limitation
 | Sentiment, gold criterion | 0.851 | 0.875 | ≥ 0.75 |
 | Sentiment, end-to-end | 0.732 | 0.757 | – |
 
-RoBERTa results: Colab T4, seed 42, epoch 3 selected on internal validation (`outputs/bert/`). Sea/Beach sentiment (0.568) is unreliable: dev has only 5 negative and 1 neutral Sea/Beach example.
+RoBERTa results: Colab T4, seed 42, epoch 3 selected on internal validation (`outputs/bert/`; executed notebook: `outputs/bert/06_bert_colab_run_2026-12-02.ipynb`). Sea/Beach sentiment (0.568) is unreliable: dev has only 5 negative and 1 neutral Sea/Beach example.
 
 Note: this repository is public. Do not commit collected Lara/Booking.com reviews or any personal data here.
 
@@ -224,4 +224,12 @@ Note: this repository is public. Do not commit collected Lara/Booking.com review
 Fine-tunes `roberta-base` (or `bert-base-uncased`) with one shared encoder, a 7-way detection head and a 7 × 3 sentiment head.
 Same labels, split and metrics as notebook 05, including the end-to-end score. Epochs and thresholds are selected on 10 % of the train hotels; dev is used once.
 Run in Colab with a T4 GPU (Runtime → Change runtime type), about 10–15 minutes. Results go to `outputs/bert/`, including `comparison_with_baseline.csv`.
-Do not commit model weights; save them to Google Drive if needed (see the last cell).
+Do not commit model weights. In Colab the last cell saves the model to `MyDrive/capstone_models/roberta_v1/` (needed by notebook 07).
+
+### 07_score_reviews.ipynb (hotel × criterion table for Fuzzy TOPSIS)
+
+Reads reviews in the Antalya schema, keeps English reviews, splits them into sentences, scores them with the saved RoBERTa model
+(from Google Drive) and aggregates per review, then per hotel and criterion. Output `outputs/scoring/hotel_criterion_scores.csv`
+(+ `.xlsx` with long table, `mean_matrix` and `n_matrix` sheets): counts of positive / neutral / negative reviews, `n_reviews`,
+`mean_score` (0–1), `std_score` (empty when n < 2), `mean_1to5`. Cells without mentions are empty, never 0.
+Until real Lara reviews are collected, it runs on the synthetic `antalya_reviews_sample.csv` (format check only).
