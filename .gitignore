@@ -42,3 +42,6 @@ Thumbs.db
 # IDE configuration
 .vscode/
 .idea/
+# Third-party review data (license/ToS) – never commit to this public repo
+data/external/
+outputs/scoring/segment_predictions.csv

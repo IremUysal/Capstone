@@ -232,4 +232,7 @@ Reads reviews in the Antalya schema, keeps English reviews, splits them into sen
 (from Google Drive) and aggregates per review, then per hotel and criterion. Output `outputs/scoring/hotel_criterion_scores.csv`
 (+ `.xlsx` with long table, `mean_matrix` and `n_matrix` sheets): counts of positive / neutral / negative reviews, `n_reviews`,
 `mean_score` (0–1), `std_score` (empty when n < 2), `mean_1to5`. Cells without mentions are empty, never 0.
-Until real Lara reviews are collected, it runs on the synthetic `antalya_reviews_sample.csv` (format check only).
+Default input (`SOURCE = "kaggle_hotels_com"`): the Kaggle dataset "Antalya 2026: Early Booking & Sentiment" (mehtapkorkmaz, CC BY-NC-SA 4.0),
+filtered to Lara/Kundu hotels (name or coordinates) with ≥ 10 English reviews. Its reviews were scraped from tr.hotels.com by the
+dataset author, so use it only for non-commercial academic work, cite it, mention the provenance in the report, and never commit
+the review files (`data/external/` is git-ignored). `SOURCE = "sample"` runs the synthetic format check instead.
