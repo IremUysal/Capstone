@@ -1,0 +1,13 @@
+{
+  "conflict_rule": "drop",
+  "min_link": 3,
+  "criterion_detection_dev_macro_f1": 0.866,
+  "criterion_target": 0.7,
+  "sentiment_dev_macro_f1": 0.849,
+  "sentiment_target": 0.75,
+  "sentiment_C": 2,
+  "train_segments": 7182,
+  "dev_segments": 1542,
+  "sentiment_pairs_train": 4471,
+  "sentiment_pairs_dev": 934
+}

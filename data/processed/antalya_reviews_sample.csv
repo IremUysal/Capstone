@@ -1,0 +1,4 @@
+hotel_id,hotel_name,region,review_id,review_text,review_rating,rating_scale,review_date,language,source,source_url,collected_at
+demo_hotel_001,Demo Resort Hotel,Lara,review_001,The beach was beautiful and the rooms were clean. The food was repetitive.,8.0,10,2026-08-15 00:00:00+00:00,en,synthetic_test,,2026-12-01T13:51:44.269853+00:00
+demo_hotel_001,Demo Resort Hotel,Lara,review_002,The staff were friendly and the pool was excellent. The room was noisy at night.,7.0,10,2026-07-20 00:00:00+00:00,en,synthetic_test,,2026-12-01T13:51:44.270851+00:00
+demo_hotel_002,Demo Beach Hotel,Lara,review_003,Excellent food and crystal clear sea.,9.0,10,2026-09-10 00:00:00+00:00,en,synthetic_test,,2026-12-01T13:51:44.270864+00:00

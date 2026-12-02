@@ -1,0 +1,8 @@
+criterion,n,n_negative,n_neutral,n_positive,macro_f1,accuracy
+Cleanliness,158,39,0,119,0.975,0.981
+Food Quality and Variety,136,14,22,100,0.735,0.882
+Location and Transportation,94,5,7,82,0.544,0.894
+Price-Performance Ratio,30,6,4,20,0.839,0.867
+Room Comfort,327,74,13,240,0.772,0.924
+Sea Quality and Beach Attractiveness,50,5,1,44,0.561,0.92
+Staff and Service Quality,139,4,2,133,0.951,0.993

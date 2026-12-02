@@ -1,0 +1,44 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Datasets are committed (private repo, < 50 MB). Do not add real review dumps with personal data.
+
+# Trained model files
+models/*.pt
+models/*.pth
+models/*.bin
+models/*.safetensors
+models/*.pkl
+models/*.joblib
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Testing cache
+.pytest_cache/
+.coverage
+
+# IDE configuration
+.vscode/
+.idea/
