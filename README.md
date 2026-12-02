@@ -216,3 +216,10 @@ See `docs/MODEL_BASELINE.md` for method, assumptions, Colab setup and limitation
 | Sentiment, end-to-end | 0.732 | – |
 
 Note: this repository is public. Do not commit collected Lara/Booking.com reviews or any personal data here.
+
+### 06_bert.ipynb (transformer model)
+
+Fine-tunes `roberta-base` (or `bert-base-uncased`) with one shared encoder, a 7-way detection head and a 7 × 3 sentiment head.
+Same labels, split and metrics as notebook 05, including the end-to-end score. Epochs and thresholds are selected on 10 % of the train hotels; dev is used once.
+Run in Colab with a T4 GPU (Runtime → Change runtime type), about 10–15 minutes. Results go to `outputs/bert/`, including `comparison_with_baseline.csv`.
+Do not commit model weights; save them to Google Drive if needed (see the last cell).
