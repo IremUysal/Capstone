@@ -207,28 +207,12 @@ Interdisciplinary Capstone Project Team
 - Industrial Engineering: Multi-criteria decision-making, Fuzzy TOPSIS, and recommendation evaluation.
 ## 14. Model Development
 
-### 05_baseline_tfidf_lr.ipynb
+See `docs/MODEL_BASELINE.md` for method, assumptions, Colab setup and limitations.
 
-Segment-level TF-IDF + Logistic Regression baseline for criterion detection (multi-label) and criterion-based sentiment.
-Hyperparameters and thresholds are selected with hotel-grouped 5-fold cross-validation on train; dev is used only for reporting; test is not used.
-
-| Task | Dev macro F1 | Target |
+| Dev macro F1 (baseline v1.1, TF-IDF + LR) | Score | Target |
 |---|---|---|
-| Criterion detection | 0.866 | ≥ 0.70 |
-| Criterion-based sentiment (gold criterion) | 0.849 | ≥ 0.75 |
+| Criterion detection | 0.862 | ≥ 0.70 |
+| Sentiment, gold criterion | 0.851 | ≥ 0.75 |
+| Sentiment, end-to-end | 0.732 | – |
 
-Assumptions pending team confirmation:
-
-- The 137 conflicting (segment, criterion) pairs are dropped (`CONFLICT_RULE = "drop"`).
-- A segment with an unmapped opinion whose taxonomy code can lead to a criterion is masked for that criterion, not treated as a negative example.
-
-Criterion labels are weak (rule-based), so high detection scores partly reflect agreement with the rules.
-
-Outputs: `outputs/baseline/`. Model environment: `requirements-model.txt`.
-
-### Running in Google Colab
-
-1. Open the notebook from GitHub (File → Open notebook → GitHub → `IremUysal/capstone`) and run all cells. The first cell clones the repository and installs the model requirements; no token is needed because the repository is public.
-2. To push results back from Colab, add Colab secrets `GH_USER` and `GH_TOKEN` (fine-grained token, Contents read/write on this repository), or download `outputs/` and push locally.
-
-Note: the repository is public. Do not commit collected Lara/Booking.com reviews or any personal data here.
+Note: this repository is public. Do not commit collected Lara/Booking.com reviews or any personal data here.

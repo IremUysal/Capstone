@@ -1,8 +1,8 @@
 criterion,C,threshold,cv_f1_train,dev_n_pos,dev_n_neg,precision,recall,f1
-Cleanliness,8.0,0.6,0.95,158,655,0.961,0.937,0.949
-Room Comfort,4.0,0.45,0.896,343,1032,0.832,0.927,0.877
-Location and Transportation,8.0,0.4,0.911,96,837,0.855,0.979,0.913
-Price-Performance Ratio,0.5,0.5,0.723,30,1370,0.694,0.833,0.758
-Food Quality and Variety,4.0,0.4,0.886,139,1403,0.808,0.906,0.854
-Staff and Service Quality,8.0,0.35,0.858,139,1403,0.831,0.921,0.874
-Sea Quality and Beach Attractiveness,8.0,0.35,0.818,53,919,0.758,0.943,0.84
+Cleanliness,8,0.55,0.95,158,662,0.956,0.962,0.959
+Room Comfort,4,0.4,0.895,343,1032,0.81,0.945,0.872
+Location and Transportation,8,0.3,0.906,96,837,0.842,1.0,0.914
+Price-Performance Ratio,2,0.4,0.725,30,1370,0.686,0.8,0.738
+Food Quality and Variety,8,0.35,0.884,139,1403,0.797,0.906,0.848
+Staff and Service Quality,4,0.4,0.859,139,1403,0.842,0.921,0.88
+Sea Quality and Beach Attractiveness,8,0.6,0.807,53,1037,0.78,0.868,0.821

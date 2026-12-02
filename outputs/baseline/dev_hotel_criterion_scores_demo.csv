@@ -1,747 +1,760 @@
 hotel_id,criterion,n_reviews,mean_score,std_score,n_positive,n_neutral,n_negative,model_version,data_snapshot
-173462,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-173462,Sea Quality and Beach Attractiveness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-173772,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-173772,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-175980,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-175980,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-175980,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-175980,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-184704,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-184704,Food Quality and Variety,2,0.75,0.3535533905932738,1,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-184704,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-184704,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-184704,Room Comfort,4,0.5,0.5773502691896257,2,0,2,baseline_tfidf_lr_v1,HAMOS_dev
-184704,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-184704,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-191608,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-191608,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-191608,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-247587,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-247978,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-247978,Room Comfort,5,0.8,0.4472135954999579,4,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-251171,Room Comfort,5,1.0,0.0,5,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-252722,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-254292,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-254292,Food Quality and Variety,2,0.875,0.1767766952966369,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-254292,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-254292,Room Comfort,7,0.7857142857142857,0.3933978962347216,5,1,1,baseline_tfidf_lr_v1,HAMOS_dev
-256729,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-256729,Room Comfort,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-257854,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-257854,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-257854,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-258733,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-258733,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-258733,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-258733,Sea Quality and Beach Attractiveness,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-258733,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-259293,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-259293,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-259293,Sea Quality and Beach Attractiveness,3,0.3333333333333333,0.5773502691896258,1,0,2,baseline_tfidf_lr_v1,HAMOS_dev
-259293,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-264198,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-267083,Food Quality and Variety,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-267083,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-267083,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-270256,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-273931,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-273931,Price-Performance Ratio,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-278847,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-279269,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-279269,Food Quality and Variety,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-279269,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-279269,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-285463,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-292810,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-293792,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-293792,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-306866,Food Quality and Variety,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-306866,Price-Performance Ratio,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-306866,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-306866,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-313863,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-318465,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-333480,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-343304,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-382578,Room Comfort,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-382578,Sea Quality and Beach Attractiveness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-402041,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-402041,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-403229,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-403234,Food Quality and Variety,3,0.8333333333333334,0.2886751345948129,2,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-403234,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-403234,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-403234,Sea Quality and Beach Attractiveness,7,0.8571428571428571,0.37796447300922725,6,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-403234,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-423240,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-425266,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-425266,Sea Quality and Beach Attractiveness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-452215,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-452215,Price-Performance Ratio,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-452215,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-454372,Food Quality and Variety,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-454372,Price-Performance Ratio,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-598353,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-598353,Food Quality and Variety,1,0.8333333333333334,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-598353,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-598353,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-768353,Food Quality and Variety,4,0.75,0.5,3,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-768353,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-768353,Price-Performance Ratio,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-768353,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-768353,Staff and Service Quality,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-843040,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-843040,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-843040,Room Comfort,1,0.3333333333333333,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-843040,Sea Quality and Beach Attractiveness,1,0.6666666666666666,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-849618,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-849618,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-849618,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-849618,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-874292,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-874292,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1006132,Food Quality and Variety,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1006132,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1006132,Room Comfort,8,0.75,0.4629100498862757,6,0,2,baseline_tfidf_lr_v1,HAMOS_dev
-1006132,Staff and Service Quality,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-1064430,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1095388,Price-Performance Ratio,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-1095388,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1137759,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1137759,Room Comfort,2,0.0,0.0,0,0,2,baseline_tfidf_lr_v1,HAMOS_dev
-1266377,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1266377,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-1266377,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1271761,Sea Quality and Beach Attractiveness,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1310486,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1310486,Location and Transportation,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-1310486,Sea Quality and Beach Attractiveness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-1314900,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1314900,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1314900,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1314900,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1323779,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1323779,Food Quality and Variety,2,0.5,0.0,0,2,0,baseline_tfidf_lr_v1,HAMOS_dev
-1323779,Location and Transportation,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-1323779,Price-Performance Ratio,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-1323779,Room Comfort,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1323779,Sea Quality and Beach Attractiveness,6,1.0,0.0,6,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1323779,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1354270,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-1354270,Room Comfort,2,0.0,0.0,0,0,2,baseline_tfidf_lr_v1,HAMOS_dev
-1361108,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-1372403,Room Comfort,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-1372403,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1381419,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1462621,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1462621,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1477518,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-1477518,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1477518,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1477518,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-1477518,Sea Quality and Beach Attractiveness,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1485545,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1485545,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1485545,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1521685,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1521685,Sea Quality and Beach Attractiveness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1571248,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1630548,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1659807,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1659807,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1659807,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1659807,Room Comfort,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-1659807,Sea Quality and Beach Attractiveness,2,0.75,0.3535533905932738,1,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-1659807,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1668083,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1668083,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1668083,Sea Quality and Beach Attractiveness,8,0.9375,0.1767766952966369,7,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-1707963,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1707963,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1707963,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1718274,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1778619,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1830458,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1830458,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1834605,Cleanliness,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-1834605,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1834605,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1863604,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1950877,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1951275,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1951275,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1951275,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1961370,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-1984591,Room Comfort,2,0.0,0.0,0,0,2,baseline_tfidf_lr_v1,HAMOS_dev
-1993657,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1993657,Food Quality and Variety,2,0.75,0.3535533905932738,1,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-1993657,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1993657,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-1993657,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2002223,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-2109108,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2109108,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2128374,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2128374,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2128374,Room Comfort,3,0.6666666666666666,0.5773502691896258,2,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-2128374,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2148543,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2151103,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2153652,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2153652,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-2182748,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2182748,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2211919,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2271007,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2271007,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2293613,Cleanliness,3,0.6666666666666666,0.5773502691896258,2,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-2293613,Food Quality and Variety,2,0.875,0.1767766952966369,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2293613,Location and Transportation,4,0.875,0.25,3,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-2293613,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2293613,Staff and Service Quality,6,1.0,0.0,6,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2307740,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2349814,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2349814,Room Comfort,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-2349837,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-2362656,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2394805,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-2394805,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-2420941,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2423667,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-2423667,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-2423890,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-2423890,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2423890,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-2442944,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2484675,Location and Transportation,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-2522723,Cleanliness,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-2522723,Room Comfort,5,0.6,0.5477225575051661,3,0,2,baseline_tfidf_lr_v1,HAMOS_dev
-2530387,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2530387,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2636640,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2636640,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2636640,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2636640,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2648819,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2691175,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-2778573,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2778573,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2855703,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2855703,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2879151,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2879151,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2894704,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2935626,Location and Transportation,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-2935626,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-2967978,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-2990951,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-3086269,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3086269,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-3090851,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3090851,Room Comfort,2,0.0,0.0,0,0,2,baseline_tfidf_lr_v1,HAMOS_dev
-3132124,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3161178,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-3161178,Room Comfort,2,0.75,0.3535533905932738,1,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-3234877,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3241697,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3263119,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-3307451,Sea Quality and Beach Attractiveness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-3332222,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3332222,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3332222,Location and Transportation,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3332222,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3332222,Sea Quality and Beach Attractiveness,9,1.0,0.0,9,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3338187,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3338187,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3338187,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3338187,Sea Quality and Beach Attractiveness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3338187,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3347357,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3347357,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3347357,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3370246,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3370246,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3370246,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3418214,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3418214,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3457161,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3457161,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3457161,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-3496258,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3496258,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3503199,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-3503199,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3554683,Room Comfort,2,0.25,0.3535533905932738,0,1,1,baseline_tfidf_lr_v1,HAMOS_dev
-3611881,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3611881,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3611881,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3645211,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3671516,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3671516,Room Comfort,5,0.8,0.4472135954999579,4,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-3671516,Sea Quality and Beach Attractiveness,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3671516,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3746650,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3746650,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3807664,Room Comfort,2,0.0,0.0,0,0,2,baseline_tfidf_lr_v1,HAMOS_dev
-3833819,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-3967232,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3977209,Food Quality and Variety,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-3985650,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3985650,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3990505,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3990896,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3990896,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3990896,Room Comfort,3,0.8333333333333334,0.28867513459481287,2,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-3990896,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3994899,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-3994899,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4003258,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4003258,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4006725,Cleanliness,3,0.6666666666666666,0.5773502691896258,2,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-4006725,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4006725,Room Comfort,5,0.2,0.447213595499958,1,0,4,baseline_tfidf_lr_v1,HAMOS_dev
-4019183,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4019183,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4028344,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4028344,Location and Transportation,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4028344,Room Comfort,11,0.6818181818181818,0.46220813886858775,7,1,3,baseline_tfidf_lr_v1,HAMOS_dev
-4028344,Staff and Service Quality,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4080641,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4080641,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4080641,Room Comfort,3,0.3333333333333333,0.5773502691896258,1,0,2,baseline_tfidf_lr_v1,HAMOS_dev
-4080641,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4116519,Room Comfort,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-4153656,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4153656,Sea Quality and Beach Attractiveness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-4245999,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-4280955,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4280955,Room Comfort,3,0.0,0.0,0,0,3,baseline_tfidf_lr_v1,HAMOS_dev
-4308786,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4343170,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4343170,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4343170,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4343170,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4382043,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4382043,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4382043,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4382043,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4382043,Staff and Service Quality,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4457434,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4504648,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4504648,Food Quality and Variety,3,0.8333333333333334,0.28867513459481287,2,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-4504648,Location and Transportation,2,0.75,0.3535533905932738,1,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-4504648,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4504648,Sea Quality and Beach Attractiveness,2,0.75,0.3535533905932738,1,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-4504648,Staff and Service Quality,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4637072,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4637072,Food Quality and Variety,1,0.75,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4637072,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4637072,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4711008,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4711008,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4711008,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4740380,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4740380,Price-Performance Ratio,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-4740380,Room Comfort,1,0.3333333333333333,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-4740380,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4751682,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4751682,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4751682,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4767879,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4767879,Food Quality and Variety,2,0.5,0.0,0,2,0,baseline_tfidf_lr_v1,HAMOS_dev
-4767879,Price-Performance Ratio,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-4767879,Room Comfort,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-4767879,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4796195,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4796195,Room Comfort,1,0.75,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4796195,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4822969,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4822969,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4822969,Room Comfort,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-4822969,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4935540,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4935540,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4935540,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4935540,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-4935540,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5003507,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-5111727,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5111727,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5111727,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5143796,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5143796,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5264379,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5264379,Room Comfort,1,0.75,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5264379,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5397478,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5528845,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5528845,Location and Transportation,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-5528845,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5528845,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5610432,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5610432,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5610432,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5695442,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5695442,Food Quality and Variety,5,1.0,0.0,5,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5695442,Location and Transportation,3,0.8333333333333334,0.2886751345948129,2,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-5695442,Price-Performance Ratio,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-5695442,Room Comfort,4,0.875,0.25,3,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-5695442,Staff and Service Quality,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5911656,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5911656,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5911656,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5911656,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-5966927,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-6031358,Food Quality and Variety,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-6031358,Price-Performance Ratio,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-6031358,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-6031358,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-6303743,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-6303743,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-6303743,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-6303743,Room Comfort,2,0.25,0.3535533905932738,0,1,1,baseline_tfidf_lr_v1,HAMOS_dev
-6303743,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-6303743,Staff and Service Quality,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-6328821,Cleanliness,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-6328821,Food Quality and Variety,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-6328821,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-6328821,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-6433329,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-6462691,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-6462691,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-6490651,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-6490651,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-6490651,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-6490651,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-6519250,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-6519250,Location and Transportation,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-6519250,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-6851612,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-6891345,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-6891345,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-6891345,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-6930690,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-6930690,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-7017600,Food Quality and Variety,3,0.3333333333333333,0.2886751345948129,0,2,1,baseline_tfidf_lr_v1,HAMOS_dev
-7017600,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-7017600,Price-Performance Ratio,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-7017600,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-7017600,Sea Quality and Beach Attractiveness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-7017600,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-7089114,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-7999093,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-7999093,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-7999093,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8278957,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8278957,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8504949,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8504949,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8504949,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8504949,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8511377,Food Quality and Variety,1,0.75,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8511377,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8511377,Room Comfort,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-8667545,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8667545,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8667545,Price-Performance Ratio,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-8667545,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-8667545,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8689105,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8689536,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8689536,Food Quality and Variety,2,0.5,0.0,0,2,0,baseline_tfidf_lr_v1,HAMOS_dev
-8689536,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8689536,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8763206,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8768839,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8890273,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8890273,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8894718,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8894718,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8894718,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8894718,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8894718,Room Comfort,1,0.6666666666666666,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-8894718,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-8894718,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9074874,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9074874,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9074874,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9074874,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9329411,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9344762,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9370193,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9370193,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9374945,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9374945,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9374945,Location and Transportation,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-9374945,Room Comfort,4,0.875,0.25,3,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-9374945,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9380040,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9380040,Room Comfort,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-9380040,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9389174,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9389174,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9389174,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9389612,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9402766,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9419708,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9419708,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9419708,Room Comfort,3,0.6666666666666666,0.5773502691896258,2,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-9419708,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9427617,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9448216,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9448216,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9448216,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9448216,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9452473,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9453763,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9460066,Cleanliness,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9460066,Food Quality and Variety,3,0.6666666666666666,0.5773502691896258,2,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-9460066,Location and Transportation,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9460066,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9460066,Room Comfort,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9460066,Sea Quality and Beach Attractiveness,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9460066,Staff and Service Quality,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9498267,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-9513264,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9513264,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9513264,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9513264,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9554178,Food Quality and Variety,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-9571628,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9582221,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9666068,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-9686149,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9686149,Food Quality and Variety,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-9686149,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9686149,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-9686149,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9686149,Staff and Service Quality,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-9691489,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9691489,Food Quality and Variety,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9691489,Location and Transportation,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9691489,Price-Performance Ratio,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9691489,Room Comfort,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9691489,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9691489,Staff and Service Quality,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9696041,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9696041,Location and Transportation,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9696041,Room Comfort,6,1.0,0.0,6,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9696041,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9735631,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-9735631,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9735631,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9735631,Room Comfort,3,0.0,0.0,0,0,3,baseline_tfidf_lr_v1,HAMOS_dev
-9735631,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9747488,Location and Transportation,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-9747488,Room Comfort,3,0.6666666666666666,0.5773502691896258,2,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-9747488,Sea Quality and Beach Attractiveness,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9751541,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9751541,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9751541,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9751541,Room Comfort,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-9751541,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9751850,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9785528,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9785528,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9794696,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9794696,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9808972,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9808972,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9808972,Room Comfort,6,0.75,0.41833001326703784,4,1,1,baseline_tfidf_lr_v1,HAMOS_dev
-9855879,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-9863442,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9863442,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9874675,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9874675,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9881618,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9885640,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9892691,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9892691,Room Comfort,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9909341,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9909341,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9909341,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9909341,Room Comfort,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9909341,Staff and Service Quality,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9915381,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9926368,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9926368,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9936665,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-9961469,Room Comfort,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-9966505,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-9966505,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9970635,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9970635,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9970635,Sea Quality and Beach Attractiveness,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-9972978,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10004054,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10004054,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10021464,Cleanliness,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10021464,Food Quality and Variety,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10021464,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10021464,Room Comfort,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10021464,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10031634,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10063488,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-10063488,Room Comfort,2,0.0,0.0,0,0,2,baseline_tfidf_lr_v1,HAMOS_dev
-10066448,Food Quality and Variety,2,0.75,0.3535533905932738,1,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-10066448,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10066448,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10066448,Room Comfort,3,0.6666666666666666,0.5773502691896258,2,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-10066448,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10082632,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10092960,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10092960,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10092960,Room Comfort,4,0.75,0.5,3,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-10092960,Sea Quality and Beach Attractiveness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10092960,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10099640,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10122061,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10122061,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10128058,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10133865,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10155207,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10175911,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10175911,Food Quality and Variety,2,0.75,0.3535533905932738,1,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-10175911,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10175911,Room Comfort,4,0.75,0.5,3,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-10176055,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10176055,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10176055,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10224064,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10270401,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10270401,Food Quality and Variety,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-10270401,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10300612,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10300612,Room Comfort,1,0.25,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-10300612,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10318507,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10419882,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-10419882,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-10441197,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10517380,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10540993,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10540993,Room Comfort,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-10540993,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10580122,Room Comfort,3,0.0,0.0,0,0,3,baseline_tfidf_lr_v1,HAMOS_dev
-10580146,Room Comfort,2,0.0,0.0,0,0,2,baseline_tfidf_lr_v1,HAMOS_dev
-10593902,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-10593902,Food Quality and Variety,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-10593902,Room Comfort,1,0.125,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-10593972,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-10593972,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10606268,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10645063,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-10645063,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-10674810,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10674810,Room Comfort,4,0.25,0.5,1,0,3,baseline_tfidf_lr_v1,HAMOS_dev
-10679514,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10679514,Room Comfort,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10708498,Room Comfort,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-10880996,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-10880996,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11002623,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11097193,Price-Performance Ratio,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-11097193,Room Comfort,1,0.8,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11097193,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11262442,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11265827,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-11274046,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11274046,Room Comfort,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11274046,Sea Quality and Beach Attractiveness,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11274046,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11295137,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11295137,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11332189,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-11365085,Cleanliness,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-11365085,Food Quality and Variety,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-11365085,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11365085,Room Comfort,3,0.3333333333333333,0.5773502691896258,1,0,2,baseline_tfidf_lr_v1,HAMOS_dev
-11365085,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11365085,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11387072,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11393398,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11406670,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11407275,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11407275,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11481706,Room Comfort,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-11496834,Cleanliness,3,0.6666666666666666,0.5773502691896258,2,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-11496834,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11496834,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11496834,Room Comfort,5,1.0,0.0,5,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11496834,Sea Quality and Beach Attractiveness,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11533861,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11596433,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11596433,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11596433,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11621408,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11621408,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11621408,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11621818,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-11622460,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11622460,Room Comfort,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11731081,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11740115,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11740115,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11740115,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11740115,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11796010,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11796010,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11796010,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11796010,Room Comfort,3,0.6666666666666666,0.5773502691896258,2,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-11796031,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11834651,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11848695,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-11848695,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-11874680,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-11904995,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-11925895,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11942539,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11945187,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11945187,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11945187,Room Comfort,4,0.75,0.5,3,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-11945187,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-11986792,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-11986792,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-12010875,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-12010875,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-12016217,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-12016217,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-12021191,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-12026663,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-12026663,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-12076955,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-12156421,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-12163610,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-12163610,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-12215311,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-12382333,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-12382333,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-12451402,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-12451402,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-12517402,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-12517402,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-12559455,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-12559455,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-12639834,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-12639834,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-12700099,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-12730379,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-12741105,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-12926406,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-12926406,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-12926406,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-12926406,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-12974351,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-12976469,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-13001531,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-13001531,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-13190669,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-13199485,Food Quality and Variety,1,0.5,,0,1,0,baseline_tfidf_lr_v1,HAMOS_dev
-13241654,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-13249946,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-13263682,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-13270278,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1,HAMOS_dev
-13353549,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-13552360,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
-13552360,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1,HAMOS_dev
+173462,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+173462,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+173772,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+173772,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+175980,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+175980,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+175980,Room Comfort,2,0.0,0.0,0,0,2,baseline_tfidf_lr_v1.1,HAMOS_dev
+175980,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+184704,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+184704,Food Quality and Variety,2,0.75,0.3535533905932738,1,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+184704,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+184704,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+184704,Room Comfort,4,0.5,0.5773502691896257,2,0,2,baseline_tfidf_lr_v1.1,HAMOS_dev
+184704,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+191608,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+191608,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+191608,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+247587,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+247978,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+247978,Room Comfort,5,0.8,0.4472135954999579,4,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+251171,Room Comfort,5,1.0,0.0,5,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+252722,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+254292,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+254292,Food Quality and Variety,2,0.875,0.1767766952966369,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+254292,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+254292,Room Comfort,8,0.8125,0.3720119045714225,6,1,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+256729,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+256729,Room Comfort,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+257854,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+257854,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+257854,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+258733,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+258733,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+258733,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+258733,Sea Quality and Beach Attractiveness,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+258733,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+259293,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+259293,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+259293,Sea Quality and Beach Attractiveness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+259293,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+264198,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+267083,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+267083,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+267083,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+270256,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+273931,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+273931,Price-Performance Ratio,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+278847,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+279269,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+279269,Food Quality and Variety,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+279269,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+279269,Room Comfort,3,0.6666666666666666,0.5773502691896258,2,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+285463,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+292810,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+293792,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+293792,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+306866,Food Quality and Variety,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+306866,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+306866,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+313863,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+318465,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+333480,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+343304,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+382578,Room Comfort,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+382578,Sea Quality and Beach Attractiveness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+402041,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+402041,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+403229,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+403234,Food Quality and Variety,3,0.8333333333333334,0.2886751345948129,2,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+403234,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+403234,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+403234,Sea Quality and Beach Attractiveness,6,1.0,0.0,6,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+403234,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+423240,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+425266,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+425266,Sea Quality and Beach Attractiveness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+452215,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+452215,Price-Performance Ratio,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+452215,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+454372,Food Quality and Variety,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+454372,Price-Performance Ratio,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+598353,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+598353,Food Quality and Variety,1,0.8333333333333334,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+598353,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+598353,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+768353,Food Quality and Variety,4,0.75,0.5,3,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+768353,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+768353,Price-Performance Ratio,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+768353,Staff and Service Quality,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+843040,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+843040,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+843040,Room Comfort,1,0.3333333333333333,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+843040,Sea Quality and Beach Attractiveness,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+849618,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+849618,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+849618,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+849618,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+874292,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+874292,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1006132,Food Quality and Variety,4,0.75,0.5,3,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+1006132,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1006132,Room Comfort,9,0.6666666666666666,0.5,6,0,3,baseline_tfidf_lr_v1.1,HAMOS_dev
+1006132,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1064430,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1095388,Price-Performance Ratio,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+1095388,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1137759,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1137759,Room Comfort,2,0.0,0.0,0,0,2,baseline_tfidf_lr_v1.1,HAMOS_dev
+1266377,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1266377,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+1266377,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1271761,Sea Quality and Beach Attractiveness,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1310486,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1310486,Location and Transportation,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+1310486,Sea Quality and Beach Attractiveness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+1314900,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1314900,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1314900,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1314900,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1323779,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1323779,Food Quality and Variety,2,0.5,0.0,0,2,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1323779,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1323779,Price-Performance Ratio,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+1323779,Room Comfort,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1323779,Sea Quality and Beach Attractiveness,6,1.0,0.0,6,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1323779,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1354270,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+1354270,Room Comfort,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+1361108,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+1372403,Room Comfort,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1372403,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1381419,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1381419,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1381419,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1462621,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1462621,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1477518,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+1477518,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1477518,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1477518,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+1477518,Sea Quality and Beach Attractiveness,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1485545,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1485545,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1485545,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1521685,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1521685,Sea Quality and Beach Attractiveness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1571248,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1630548,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1659807,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1659807,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1659807,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1659807,Room Comfort,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+1659807,Sea Quality and Beach Attractiveness,2,0.75,0.3535533905932738,1,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1659807,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1668083,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1668083,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1668083,Sea Quality and Beach Attractiveness,7,0.9285714285714286,0.1889822365046136,6,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1707963,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1707963,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1707963,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1741436,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+1778619,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1830458,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1830458,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1834605,Cleanliness,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1834605,Room Comfort,1,0.6666666666666666,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1834605,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1863604,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1950877,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1951275,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1951275,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1951275,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1961370,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+1961370,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+1984591,Room Comfort,2,0.0,0.0,0,0,2,baseline_tfidf_lr_v1.1,HAMOS_dev
+1993657,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1993657,Food Quality and Variety,2,0.75,0.3535533905932738,1,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1993657,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1993657,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+1993657,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2002223,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+2109108,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2109108,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2128374,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2128374,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2128374,Room Comfort,3,0.6666666666666666,0.5773502691896258,2,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+2128374,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2148543,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2151103,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2153652,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2153652,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+2182748,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2182748,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2211919,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2271007,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2271007,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2293613,Cleanliness,3,0.6666666666666666,0.5773502691896258,2,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+2293613,Food Quality and Variety,2,0.875,0.1767766952966369,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2293613,Location and Transportation,4,0.875,0.25,3,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2293613,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2293613,Staff and Service Quality,6,1.0,0.0,6,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2307740,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2349814,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2349814,Room Comfort,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2349837,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+2362656,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2394805,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+2394805,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+2420941,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2423667,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+2423667,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+2423890,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+2423890,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2423890,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+2442944,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2484675,Location and Transportation,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+2522723,Cleanliness,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+2522723,Room Comfort,5,0.6,0.5477225575051661,3,0,2,baseline_tfidf_lr_v1.1,HAMOS_dev
+2530387,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2530387,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2636640,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2636640,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2636640,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2636640,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2636640,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2648819,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2691175,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+2778573,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2778573,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2855703,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2855703,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2879151,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2879151,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2894704,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2935626,Location and Transportation,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+2935626,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+2967978,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+2967978,Room Comfort,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+2990951,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+3086269,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3086269,Room Comfort,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3090851,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3090851,Room Comfort,2,0.0,0.0,0,0,2,baseline_tfidf_lr_v1.1,HAMOS_dev
+3132124,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3161178,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+3161178,Room Comfort,2,0.75,0.3535533905932738,1,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3234877,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3234877,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3241697,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3263119,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+3307451,Sea Quality and Beach Attractiveness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+3332222,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3332222,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3332222,Location and Transportation,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3332222,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3332222,Sea Quality and Beach Attractiveness,9,1.0,0.0,9,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3338187,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3338187,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3338187,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3338187,Sea Quality and Beach Attractiveness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3338187,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3347357,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3347357,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3347357,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3370246,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3370246,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3370246,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3418214,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3418214,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3457161,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3457161,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3457161,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+3496258,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3496258,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3503199,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+3503199,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3554683,Room Comfort,2,0.25,0.3535533905932738,0,1,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+3611881,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3611881,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3611881,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3645211,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3671516,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3671516,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3671516,Room Comfort,5,0.8,0.4472135954999579,4,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+3671516,Sea Quality and Beach Attractiveness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3671516,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3746650,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3746650,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3807664,Room Comfort,2,0.0,0.0,0,0,2,baseline_tfidf_lr_v1.1,HAMOS_dev
+3833819,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+3967232,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3977209,Food Quality and Variety,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+3985650,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3985650,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3990505,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3990896,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3990896,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3990896,Room Comfort,3,0.8333333333333334,0.28867513459481287,2,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3990896,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3994899,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+3994899,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4003258,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4003258,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4006725,Cleanliness,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+4006725,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4006725,Room Comfort,5,0.2,0.447213595499958,1,0,4,baseline_tfidf_lr_v1.1,HAMOS_dev
+4019183,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4019183,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4028344,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4028344,Location and Transportation,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4028344,Room Comfort,11,0.6818181818181818,0.46220813886858775,7,1,3,baseline_tfidf_lr_v1.1,HAMOS_dev
+4028344,Staff and Service Quality,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4080641,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4080641,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4080641,Room Comfort,3,0.3333333333333333,0.5773502691896258,1,0,2,baseline_tfidf_lr_v1.1,HAMOS_dev
+4080641,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4116519,Room Comfort,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4153656,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4153656,Sea Quality and Beach Attractiveness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+4245999,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+4280955,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4280955,Room Comfort,3,0.3333333333333333,0.5773502691896258,1,0,2,baseline_tfidf_lr_v1.1,HAMOS_dev
+4308786,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4343170,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4343170,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4343170,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4343170,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4382043,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4382043,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4382043,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4382043,Room Comfort,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4382043,Staff and Service Quality,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4457434,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4504648,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4504648,Food Quality and Variety,3,0.8333333333333334,0.28867513459481287,2,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4504648,Location and Transportation,2,0.75,0.3535533905932738,1,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4504648,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4504648,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4504648,Staff and Service Quality,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4637072,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4637072,Food Quality and Variety,1,0.75,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4637072,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4637072,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4711008,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4711008,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4740380,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4740380,Price-Performance Ratio,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4740380,Room Comfort,1,0.3333333333333333,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+4740380,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4751682,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4751682,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4751682,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4767879,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4767879,Food Quality and Variety,2,0.5,0.0,0,2,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4767879,Price-Performance Ratio,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+4767879,Room Comfort,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+4767879,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4796195,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4796195,Room Comfort,1,0.75,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4796195,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4822969,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4822969,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4822969,Room Comfort,2,0.75,0.3535533905932738,1,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4822969,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4935540,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4935540,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4935540,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4935540,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+4935540,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5003507,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+5111727,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5111727,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5111727,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5111727,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5143796,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5143796,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5264379,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5264379,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5264379,Room Comfort,1,0.75,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5264379,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5397478,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5528845,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5528845,Location and Transportation,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5528845,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5528845,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5610432,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5610432,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5610432,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5695442,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5695442,Food Quality and Variety,5,1.0,0.0,5,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5695442,Location and Transportation,3,0.8333333333333334,0.2886751345948129,2,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5695442,Price-Performance Ratio,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5695442,Room Comfort,4,0.875,0.25,3,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5695442,Staff and Service Quality,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5911656,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5911656,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5911656,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5911656,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+5966927,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6031358,Food Quality and Variety,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6031358,Price-Performance Ratio,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6031358,Room Comfort,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6031358,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6303743,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+6303743,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6303743,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6303743,Room Comfort,2,0.3333333333333333,0.4714045207910317,0,1,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+6303743,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6303743,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6327650,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6328821,Cleanliness,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6328821,Food Quality and Variety,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6328821,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+6328821,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6433329,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6462691,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6462691,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6490651,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6490651,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6490651,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6490651,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6519250,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6519250,Food Quality and Variety,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6519250,Location and Transportation,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6519250,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+6851612,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+6891345,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6891345,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6891345,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6930690,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+6930690,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+7017600,Food Quality and Variety,3,0.3333333333333333,0.2886751345948129,0,2,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+7017600,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+7017600,Price-Performance Ratio,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+7017600,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+7017600,Sea Quality and Beach Attractiveness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+7017600,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+7089114,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+7999093,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+7999093,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+7999093,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8278957,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8278957,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8504949,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8504949,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8504949,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8504949,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8511377,Food Quality and Variety,1,0.75,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8511377,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8511377,Room Comfort,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8667545,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8667545,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8667545,Price-Performance Ratio,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8667545,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+8667545,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8689105,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+8689105,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8689536,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8689536,Food Quality and Variety,2,0.5,0.0,0,2,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8689536,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8689536,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8763206,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8768839,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8890273,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8890273,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8894718,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8894718,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8894718,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8894718,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8894718,Room Comfort,1,0.6666666666666666,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8894718,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+8894718,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9074874,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9074874,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9074874,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9074874,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9329411,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9344762,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9370193,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9370193,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9374945,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9374945,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9374945,Location and Transportation,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9374945,Room Comfort,4,0.875,0.25,3,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9374945,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9380040,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9380040,Room Comfort,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+9380040,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9389174,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9389174,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9389174,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9389612,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9402766,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9419708,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9419708,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9419708,Room Comfort,3,0.6666666666666666,0.5773502691896258,2,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+9419708,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9448216,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9448216,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9448216,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9448216,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9452473,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9452473,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+9453763,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9460066,Cleanliness,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9460066,Food Quality and Variety,3,0.6666666666666666,0.5773502691896258,2,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+9460066,Location and Transportation,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9460066,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9460066,Room Comfort,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9460066,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9460066,Staff and Service Quality,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9498267,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+9513264,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9513264,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9513264,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9513264,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9554178,Food Quality and Variety,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9571628,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9582221,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9666068,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+9686149,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9686149,Food Quality and Variety,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9686149,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9686149,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9686149,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+9686149,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9686149,Staff and Service Quality,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9691489,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9691489,Food Quality and Variety,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9691489,Location and Transportation,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9691489,Price-Performance Ratio,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9691489,Room Comfort,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9691489,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9691489,Staff and Service Quality,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9696041,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9696041,Location and Transportation,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9696041,Room Comfort,6,1.0,0.0,6,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9735631,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+9735631,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9735631,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9735631,Room Comfort,3,0.0,0.0,0,0,3,baseline_tfidf_lr_v1.1,HAMOS_dev
+9735631,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9747488,Location and Transportation,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+9747488,Room Comfort,3,0.6666666666666666,0.5773502691896258,2,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+9747488,Sea Quality and Beach Attractiveness,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9751541,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9751541,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9751541,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9751541,Room Comfort,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+9751541,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9751850,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9758324,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9785528,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9785528,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9794696,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9794696,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9808972,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9808972,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9808972,Room Comfort,6,0.75,0.41833001326703784,4,1,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+9855879,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+9863442,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9863442,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9874675,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9874675,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9881618,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9885640,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9892691,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9892691,Room Comfort,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9909341,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9909341,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9909341,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9909341,Room Comfort,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9909341,Staff and Service Quality,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9915381,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9926368,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9926368,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9936665,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+9961469,Room Comfort,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+9966505,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+9966505,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9970635,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9970635,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9970635,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9970635,Sea Quality and Beach Attractiveness,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+9972978,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10004054,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10004054,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10021464,Cleanliness,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10021464,Food Quality and Variety,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10021464,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10021464,Room Comfort,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10021464,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10031634,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10063488,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+10063488,Room Comfort,2,0.0,0.0,0,0,2,baseline_tfidf_lr_v1.1,HAMOS_dev
+10066448,Food Quality and Variety,2,0.75,0.3535533905932738,1,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10066448,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10066448,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10066448,Room Comfort,4,0.5,0.5773502691896257,2,0,2,baseline_tfidf_lr_v1.1,HAMOS_dev
+10066448,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10082632,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10092960,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10092960,Location and Transportation,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10092960,Room Comfort,4,0.75,0.5,3,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+10092960,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10099640,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10122061,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10122061,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10128058,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10133865,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10155207,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10175911,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10175911,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10175911,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10175911,Room Comfort,4,0.75,0.5,3,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+10176055,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10176055,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10176055,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10224064,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10270401,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10270401,Food Quality and Variety,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+10270401,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10300612,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10300612,Room Comfort,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10300612,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10318507,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10419882,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+10419882,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+10441197,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10517380,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10535490,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10540993,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10540993,Room Comfort,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+10540993,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10570388,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10580122,Room Comfort,3,0.0,0.0,0,0,3,baseline_tfidf_lr_v1.1,HAMOS_dev
+10580146,Room Comfort,2,0.0,0.0,0,0,2,baseline_tfidf_lr_v1.1,HAMOS_dev
+10593902,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+10593902,Food Quality and Variety,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+10593902,Room Comfort,1,0.125,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+10593972,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+10593972,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10606268,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10645063,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+10645063,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+10674810,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10674810,Room Comfort,4,0.5,0.5773502691896257,2,0,2,baseline_tfidf_lr_v1.1,HAMOS_dev
+10679514,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10679514,Room Comfort,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10708498,Room Comfort,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10880996,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+10880996,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11002623,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11097193,Price-Performance Ratio,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11097193,Room Comfort,1,0.8,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11097193,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11262442,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11265827,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+11274046,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11274046,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11274046,Room Comfort,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11274046,Sea Quality and Beach Attractiveness,4,1.0,0.0,4,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11274046,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11295137,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11295137,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11332189,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+11365085,Cleanliness,2,0.5,0.7071067811865476,1,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+11365085,Food Quality and Variety,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11365085,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11365085,Room Comfort,3,0.3333333333333333,0.5773502691896258,1,0,2,baseline_tfidf_lr_v1.1,HAMOS_dev
+11365085,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11387072,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11393398,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11406670,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11407275,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11407275,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11481706,Room Comfort,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11496834,Cleanliness,3,0.6666666666666666,0.5773502691896258,2,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+11496834,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11496834,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11496834,Room Comfort,5,1.0,0.0,5,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11496834,Sea Quality and Beach Attractiveness,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11533861,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11596433,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11596433,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11596433,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11621408,Food Quality and Variety,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11621408,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11621408,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11621818,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+11622460,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11622460,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11622460,Room Comfort,3,1.0,0.0,3,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11731081,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11731081,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11740115,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11740115,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11740115,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11740115,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11796010,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11796010,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11796010,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11796010,Room Comfort,3,0.6666666666666666,0.5773502691896258,2,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+11796031,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11834651,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11848695,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+11848695,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+11874680,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+11904995,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+11925895,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11942539,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11945187,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11945187,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11945187,Room Comfort,4,0.75,0.5,3,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+11945187,Staff and Service Quality,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+11986792,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+11986792,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+12010875,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+12010875,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+12016217,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+12016217,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+12021191,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+12026663,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+12026663,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+12076955,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+12112400,Room Comfort,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+12163610,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+12163610,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+12215311,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+12382333,Price-Performance Ratio,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+12382333,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+12451402,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+12451402,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+12517402,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+12517402,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+12559455,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+12559455,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+12639834,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+12639834,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+12700099,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+12730379,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+12741105,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+12926406,Cleanliness,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+12926406,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+12926406,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+12926406,Staff and Service Quality,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+12974351,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+12976469,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+13001531,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+13001531,Room Comfort,2,1.0,0.0,2,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+13190669,Room Comfort,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+13199485,Food Quality and Variety,1,0.5,,0,1,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+13241654,Location and Transportation,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+13249946,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+13263682,Sea Quality and Beach Attractiveness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+13270278,Cleanliness,1,0.0,,0,0,1,baseline_tfidf_lr_v1.1,HAMOS_dev
+13353549,Food Quality and Variety,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+13552360,Cleanliness,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev
+13552360,Room Comfort,1,1.0,,1,0,0,baseline_tfidf_lr_v1.1,HAMOS_dev

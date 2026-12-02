@@ -1,0 +1,8 @@
+criterion,n_cells,n_mentioned,e2e_macro_f1
+Cleanliness,820,158,0.927
+Food Quality and Variety,1539,136,0.647
+Location and Transportation,931,94,0.507
+Price-Performance Ratio,1400,30,0.65
+Room Comfort,1359,327,0.664
+Sea Quality and Beach Attractiveness,1087,50,0.396
+Staff and Service Quality,1542,139,0.431
