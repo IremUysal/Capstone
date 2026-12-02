@@ -228,7 +228,7 @@ Outputs: `outputs/baseline/`. Model environment: `requirements-model.txt`.
 
 ### Running in Google Colab
 
-1. Create a fine-grained GitHub token with read/write access to this repository.
-2. In Colab, open the key icon (Secrets) and add `GH_USER` and `GH_TOKEN`.
-3. Open the notebook from GitHub (File → Open notebook → GitHub) and run all cells. The first cell clones the repository and installs the model requirements.
-4. To save results, commit and push from Colab, or download `outputs/` and push locally.
+1. Open the notebook from GitHub (File → Open notebook → GitHub → `IremUysal/capstone`) and run all cells. The first cell clones the repository and installs the model requirements; no token is needed because the repository is public.
+2. To push results back from Colab, add Colab secrets `GH_USER` and `GH_TOKEN` (fine-grained token, Contents read/write on this repository), or download `outputs/` and push locally.
+
+Note: the repository is public. Do not commit collected Lara/Booking.com reviews or any personal data here.
