@@ -1,0 +1,5 @@
+,pred_none,pred_negative,pred_neutral,pred_positive
+gold_none,7572,44,5,123
+gold_negative,20,119,5,3
+gold_neutral,7,5,33,4
+gold_positive,56,6,8,668

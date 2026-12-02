@@ -1,0 +1,4 @@
+task,target,baseline_tfidf_lr,transformer,difference
+Criterion detection,0.7,0.862,0.867,0.005
+"Sentiment, gold criterion",0.75,0.851,0.875,0.024
+"Sentiment, end-to-end",,0.732,0.757,0.025

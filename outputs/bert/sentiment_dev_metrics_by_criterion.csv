@@ -1,0 +1,8 @@
+criterion,n,macro_f1
+Cleanliness,158,0.983
+Room Comfort,327,0.829
+Location and Transportation,94,0.722
+Price-Performance Ratio,30,0.852
+Food Quality and Variety,136,0.853
+Staff and Service Quality,139,0.931
+Sea Quality and Beach Attractiveness,50,0.568

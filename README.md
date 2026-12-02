@@ -209,11 +209,13 @@ Interdisciplinary Capstone Project Team
 
 See `docs/MODEL_BASELINE.md` for method, assumptions, Colab setup and limitations.
 
-| Dev macro F1 (baseline v1.1, TF-IDF + LR) | Score | Target |
-|---|---|---|
-| Criterion detection | 0.862 | ≥ 0.70 |
-| Sentiment, gold criterion | 0.851 | ≥ 0.75 |
-| Sentiment, end-to-end | 0.732 | – |
+| Dev macro F1 | TF-IDF + LR (v1.1) | RoBERTa-base | Target |
+|---|---|---|---|
+| Criterion detection | 0.862 | 0.867 | ≥ 0.70 |
+| Sentiment, gold criterion | 0.851 | 0.875 | ≥ 0.75 |
+| Sentiment, end-to-end | 0.732 | 0.757 | – |
+
+RoBERTa results: Colab T4, seed 42, epoch 3 selected on internal validation (`outputs/bert/`). Sea/Beach sentiment (0.568) is unreliable: dev has only 5 negative and 1 neutral Sea/Beach example.
 
 Note: this repository is public. Do not commit collected Lara/Booking.com reviews or any personal data here.
 

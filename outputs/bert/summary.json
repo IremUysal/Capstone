@@ -1,0 +1,15 @@
+{
+  "model": "roberta-base",
+  "epochs": 4,
+  "selected_epoch": 3,
+  "max_len": 160,
+  "batch": 32,
+  "lr": 2e-05,
+  "seed": 42,
+  "conflict_rule": "drop",
+  "code2crit_source": "train only",
+  "selection": "10% train hotels (internal val)",
+  "criterion_detection_dev_macro_f1": 0.867,
+  "sentiment_dev_macro_f1_gold_criterion": 0.875,
+  "sentiment_dev_macro_f1_end_to_end": 0.757
+}

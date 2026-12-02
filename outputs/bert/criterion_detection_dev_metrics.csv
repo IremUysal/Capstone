@@ -1,0 +1,8 @@
+criterion,threshold,n_pos,n_neg,precision,recall,f1
+Cleanliness,0.8,158,662,0.932,0.956,0.944
+Room Comfort,0.7,343,1032,0.813,0.889,0.85
+Location and Transportation,0.55,96,837,0.879,0.906,0.892
+Price-Performance Ratio,0.85,30,1370,0.718,0.933,0.812
+Food Quality and Variety,0.85,139,1403,0.803,0.878,0.838
+Staff and Service Quality,0.75,139,1403,0.849,0.928,0.887
+Sea Quality and Beach Attractiveness,0.85,53,1037,0.769,0.943,0.847
